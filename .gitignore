@@ -1,7 +1,7 @@
 # Dependências
 node_modules/
 
-# Variáveis de ambiente (nunca suba chaves de API ou senhas)
+# Variáveis de ambiente
 .env
 .env.local
 .env.development.local
