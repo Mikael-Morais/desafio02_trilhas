@@ -12,6 +12,10 @@
     justify-content: space-between;
 }
 
+.form-column{
+    padding: 40px;
+}
+
 .image-section{
     display: flex;
     flex-direction: column;
@@ -26,4 +30,11 @@
 .image-section .logo{
     width: 180px;
     align-self: center;
+}
+
+.inputContainer {
+    display: flex;
+    flex-direction: column;
+    position:absolute;
+    width: 600px;
 }
