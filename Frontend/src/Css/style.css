@@ -13,13 +13,40 @@
 }
 
 .form-column{
-    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* padding: 80px; */
+    width: 60%;
+    min-height: 100vh;
+}
+
+.form-column header,
+.form-section{
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-column header{
+    margin-top: 80px;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin: 5% 0;
 }
 
 .image-section{
     display: flex;
     flex-direction: column;
-    background-color: blue;
+    background-color: #2135A6;
+    width: 40%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
 }
 
 .image-section img{
@@ -32,9 +59,44 @@
     align-self: center;
 }
 
+.image-section .illustration{
+    max-width: 650px;
+    align-self: center;
+}
+
 .inputContainer {
     display: flex;
     flex-direction: column;
-    position:absolute;
-    width: 600px;
+    width: 100%;
+}
+
+.inputContainer input, .inputContainer select {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    min-height: 48px;
+}
+
+.button-container{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.btn-reset, .btn-submit {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-reset {
+    background-color: transparent;
+    color: #E43A12;
+    border: 1px solid #E43A12;
+}
+
+.btn-submit {
+    background-color: #E43A12;
+    color: #fff;
 }

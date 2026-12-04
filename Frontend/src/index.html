@@ -11,49 +11,57 @@
   <div class="container">
     
     <div class="form-column">
-      <header>
-        <h1>Formulário de inscrição</h1>
-        <p>Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</p>
-      </header>
+        <header>
+          <h1>Formulário de inscrição</h1>
+          <p>Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</p>
+        </header>
 
-      <main>
-        <section class="form-section">
-          <h2>Informações do participante</h2>
-          <form>
+        <main>
+            <section class="form-section">
+              <h2>Informações do participante</h2>
+              <form>
+                <div class="inputContainer">
+                  <label for="nome">Nome Completo</label>
+                  <input type="text" id="nome">
 
-          </form>
-        </section>
-      </main>
+                  <label for="nascimento"> Data de Nascimento</label>
+                  <input type="date" id="nascimento" max="2026-12-31">
 
-      <div class="inputContainer">
-        <label for="nome">Nome Completo</label>
-        <input type="text" id="nome"> 
+                  <label for="CPF"> CPF</label>
+                  <input type="number" id="CPF">
 
-        <label for="nascimento"> Data de Nascimento</label>
-        <input type="text" id="nascimento">
+                  <Label for="sexo"> Sexo</Label>
+                  <select id="sexo" required>
+                      <option value="feminino">Feminino</option>
+                      <option value="masculino">Masculino</option>
+                      <option value="outro">Outro</option>
+                      <option value="nao_informar">Prefiro não informar</option>
+                  </select>
 
-        <label for="CPF"> CPF</label>
-        <input type="number" id="CPF">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
 
-        <Label for="sexo"> Sexo</Label>
-        <select id="sexo" required>
-            <option value="Feminino">Feminino</option>
-            <option value="Masculino">Masculino</option>
-            <option value="Outro">Outro</option>
-            <option value="Prefiro não informar">Prefiro não informar</option>
-        </select>
-      
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="example@gmail.com" required> 
+                  <Label for="telefone"> Telefone</Label>
+                  <input type="number" id="telefone">
 
-        <Label for="telefone"> Telefone</Label>
-        <input type="number" id="telefone">
-       </div>
+                  <div class="checkbox-container">
+                    <input type ="radio" id="termos" name="termos" required>
+                    <label for="termos">Declaro que li e concordo com os <span>Termos e Condições</span> e com a <span>Política de Privacidade</span></label>
+                  </div>
+
+                  <div class="button-container">
+                    <button class="btn-reset" type="reset">Limpar</button>
+                    <button class="btn-submit" type="submit">Enviar Inscrição</button>
+                  </div>
+                </div>
+              </form>
+          </section>
+        </main>
     </div>
 
     <aside class="image-section">
-      <img src="./Assets/Ilustration.png" alt="Menino com Notebook">
-      <img class="logo" src="./Assets/logo-trilhas-inova.png" alt="Logo programa Trilhas">
+          <img class="illustration" src="./Assets/Ilustration.png" alt="Menino com Notebook">
+          <img class="logo" src="./Assets/logo-trilhas-inova.png" alt="Logo programa Trilhas">
     </aside>
 
   </div>
