@@ -100,3 +100,14 @@ main{
     background-color: #E43A12;
     color: #fff;
 }
+
+.validRule {
+    color: green;
+    font-size: 8px;
+    
+}
+
+.invalidRule {
+    color: red;
+    font-size: 8px;
+}
